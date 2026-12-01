@@ -145,7 +145,7 @@ async function payWithMpesa() {
     );
 
   } catch (e) {
-    console.error("DÉRAVA M-PESA ERROR:", e);s
+    console.error("DÉRAVA M-PESA ERROR:", e);
     showCheckout(
       "Payment error: " + (e.message || String(e)),
       "error"
